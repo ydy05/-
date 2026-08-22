@@ -1,0 +1,15 @@
+external_data_path: data/external/records.csv
+fixed_user_id: "1001"
+
+api:
+  timeout_seconds: 8
+  max_retries: 1
+  timezone: Asia/Shanghai
+  weather:
+    geocoding_url: https://geocoding-api.open-meteo.com/v1/search
+    forecast_url: https://api.open-meteo.com/v1/forecast
+    air_quality_url: https://air-quality-api.open-meteo.com/v1/air-quality
+  location:
+    url: https://ipwho.is
+  time:
+    url: https://timeapi.io/api/time/current/zone

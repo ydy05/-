@@ -1,0 +1,58 @@
+# Python 字节码与缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# 测试、类型检查与覆盖率缓存
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.ipynb_checkpoints/
+
+# 构建与打包产物
+build/
+dist/
+*.egg-info/
+
+# 密钥与本地环境配置
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# 应用运行时生成文件
+logs/
+*.log
+chroma_db/
+md5.text
+
+# 仅保留在本地的旧版源码快照
+original_code_before_api/
+
+# SQLite 临时文件
+*.sqlite3-journal
+*.sqlite3-shm
+*.sqlite3-wal
+
+# 编辑器与操作系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
