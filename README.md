@@ -41,6 +41,7 @@ flowchart LR
 ```text
 .
 ├── app.py                       # Streamlit 应用入口
+├── requirements.txt              # Python 运行依赖及版本
 ├── agent/
 │   ├── react_agent.py           # Agent 创建与流式执行
 │   └── tools/                   # RAG、报告与实时 API 工具
@@ -67,8 +68,10 @@ conda activate sweepmate-ai
 ### 2. 安装依赖
 
 ```powershell
-python -m pip install streamlit langchain langchain-community langchain-chroma langchain-text-splitters langchain-qwq dashscope PyYAML pypdf chromadb
+python -m pip install -r requirements.txt
 ```
+
+`requirements.txt` 锁定了在 Python 3.12 环境中验证通过的依赖版本，便于复现运行环境。
 
 ### 3. 配置模型密钥
 
